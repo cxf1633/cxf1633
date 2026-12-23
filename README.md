@@ -6,6 +6,8 @@
 
 我创立了 [BrainFix Studio · 脑洞维修部](https://github.com/BrainFixStudio)，专修不正经的灵感。
 
+[浏览个人作品集](https://cxf1633.github.io/) · [体验赛车展厅](https://cxf1633.github.io/#work)
+
 ---
 
 ## 🛠️ 技术栈
